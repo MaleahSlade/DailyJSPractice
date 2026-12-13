@@ -77,5 +77,5 @@ function printStars(count) {
     return stars;
 }
 
-console.log(`"${printStars(4)}"`);  // "****"
+console.log(printStars(4)); 
 console.log(`"${printStars(0)}"`);  // ""  (quotes added so you can see it's empty)
