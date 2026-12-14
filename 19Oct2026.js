@@ -76,3 +76,4 @@ function isDivisibleBy(number, divisor) {
 console.log(isDivisibleBy(12, 6));
 console.log(isDivisibleBy(12, 3));
 console.log(isDivisibleBy(21, 2));
+
